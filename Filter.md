@@ -29,5 +29,5 @@ This kind of filters are used to find a time point or a time span where some kin
 ### Threshold-Related Filter
 This kind of filter are used to find data over or under a certain threshold.  
 
-**See also:** [ThresholdFilter](#), [OverThresholdFilter](#), [UnderThresholdFilter](#)
+**See also:** [ThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter), [OverThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses), [UnderThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses)
 [[images/threshold_filter.jpg|alt=Filter]]
