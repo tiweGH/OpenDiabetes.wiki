@@ -7,7 +7,7 @@
    1. [Threshold-Related Filter](#threshold-related-filter)
 
 ## Outline
-For data filtering we provide the abstract ``Filter`` class. Filters can be registered at processing services like the DataSlicer and have to extend the Filter class. Multiple filters are combined with the logical "and" paradigm. As shown in the figure below, filters take a data array together with options. The filter will delete not matching data from the array and returns it together with a list of time spans where continuous data is present (this could be used to find the data in the complete array again). 
+For data filtering we provide the abstract ``Filter`` class. Filters can be registered at processing services like the ``DataSlicer`` and have to extend the Filter class. Multiple filters are combined with the logical "and" paradigm. As shown in the figure below, filters take a data array together with options. The filter will delete not matching data from the array and returns it together with a list of time spans where continuous data is present (this could be used to find the data in the complete array again). 
 [[images/filter_block.jpg|alt=Filter]]
 
 ## Method Summary
@@ -15,7 +15,7 @@ For data filtering we provide the abstract ``Filter`` class. Filters can be regi
 |---|---|
 |FilterType **getType**()|Returns the Subclasses' corresponding FilterType|
 |boolean **matchesFilterParameters**(VaultEntry entry)|Returns true if ``entry`` matches the Subclasses' specific filtering behaviour|
-|FilterResult **filter**(List<VaultEntry> data)|Returns a ``FilterResult``, consisting of a list of matching ``VaultEntry`` and a list of time spans. Uses the Subclasses' ``matchesFilterParameters(VaultEntry entry)`` for the filtering process.|
+|FilterResult **filter**(List<VaultEntry> data)|Returns a ``FilterResult``, consisting of a list of matching ``VaultEntry`` and a list of time spans. Uses the Subclasses' ``matchesFilterParameters()`` for the filtering process.|
 
 
 ## Filter Types
