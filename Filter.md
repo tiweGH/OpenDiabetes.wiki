@@ -29,5 +29,26 @@ This kind of filters are used to find a time point or a time span where some kin
 ### Threshold-Related Filter
 This kind of filter are used to find data over or under a certain threshold.  
 
+## Special Filter
+### CombinationFilter
+
+The CombinationFilter is a special kind of Filter. The CombinationFilter combines two Filter on different datasets. Another of it’s special Features is, that the CombinationFilter has two lists of VaultEntry, which will be used later in the .filter method. The first list of VaultEntry is set during the Constructor, this set is the basicData. The Second list is only used during the filter. In the Constructor there will also be set two Filter (firstFilter and secondFilter). 
+
+###Filter mechanics
+The main difference between other Filter is the Filter mechanic. At first the CombinationFilter filters the given list of VaultEntry with the firstFilter (set in the Constructor). The next step can be a little confusing. For every item of the result, from the first Filter, a new Filter gets created from the second Filter and get saved in a new list of Filters. At next there will be called the normal .filter method from the super class, which calls the matchesFilterParameters from the CombinationFilter. But the .filter method will be called with the basicData.
+The matchesFilterParameter checks if the given vaultEntry is accepted by an Filter in the new created list of Filters.
+
+###Example:
+One possible example for this Filter woud be following:
+    	Filter firstFilter = new EventFilter(VaultEntryType.HEART_RATE);
+    	Filter secondFilter = new TimePointFilter(LocalTime.MIN, 15);
+    	List<VaultEntry> data = StaticDataset.getStaticDataset();
+    	Filter combinationFilter = new CombinationFilter(data, firstFilter, secondFilter);
+    	FilterResult result = combinationFilter.filter(data);
+By this example the Combination Filter first searches all VaultEntries, which have the VaultEntryType = Heart_rate. After that there will searched for all VaultEntries which are in a range of 15 Minutes around an Heart_Rate event.
+
+
+
+
 **See also:** [ThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter), [OverThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses), [UnderThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses)
 [[images/threshold_filter.jpg|alt=Filter]]
