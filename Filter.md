@@ -5,6 +5,8 @@
 1. [Filter Types](#filter-types)
    1. [Time-Related Filter](#time-related-filter)
    1. [Threshold-Related Filter](#threshold-related-filter)
+1. [Special Filter](#special-filter)
+   1. [CombinationFilter](#combination-filter)
 
 ## Outline
 For data filtering we provide the abstract ``Filter`` class. Filters can be registered at processing services like the ``DataSlicer`` and have to extend the Filter class. Multiple filters are combined with the logical "and" paradigm. As shown in the figure below, filters take a data array together with options. The filter will delete not matching data from the array and returns it together with a list of time spans where continuous data is present (this could be used to find the data in the complete array again). 
