@@ -50,3 +50,4 @@ One possible example for this Filter woud be following:
     	Filter combinationFilter = new CombinationFilter(data, firstFilter, secondFilter);
     	FilterResult result = combinationFilter.filter(data);
 By this example the Combination Filter first searches all VaultEntries, which have the VaultEntryType = Heart_rate. After that there will searched for all VaultEntries which are in a range of 15 Minutes around an Heart_Rate event.
+**See also:** [CombinationFilter](https://github.com/tiweGH/OpenDiabetes/wiki/CombinationFilter)
