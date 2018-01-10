@@ -44,10 +44,12 @@ The matchesFilterParameter checks if the given vaultEntry is accepted by an Filt
 
 #### Example:
 One possible example for this Filter woud be following:
+<code>
     	Filter firstFilter = new EventFilter(VaultEntryType.HEART_RATE);
     	Filter secondFilter = new TimePointFilter(LocalTime.MIN, 15);
     	List<VaultEntry> data = StaticDataset.getStaticDataset();
     	Filter combinationFilter = new CombinationFilter(data, firstFilter, secondFilter);
     	FilterResult result = combinationFilter.filter(data);
+</code>
 By this example the Combination Filter first searches all VaultEntries, which have the VaultEntryType = Heart_rate. After that there will searched for all VaultEntries which are in a range of 15 Minutes around an Heart_Rate event.
 **See also:** [CombinationFilter](https://github.com/tiweGH/OpenDiabetes/wiki/CombinationFilter)
