@@ -28,6 +28,8 @@ This kind of filters are used to find a time point or a time span where some kin
 
 ### Threshold-Related Filter
 This kind of filter are used to find data over or under a certain threshold.  
+**See also:** [ThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter), [OverThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses), [UnderThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses)
+[[images/threshold_filter.jpg|alt=Filter]]
 
 ## Special Filter
 ### CombinationFilter
@@ -46,9 +48,3 @@ One possible example for this Filter woud be following:
     	Filter combinationFilter = new CombinationFilter(data, firstFilter, secondFilter);
     	FilterResult result = combinationFilter.filter(data);
 By this example the Combination Filter first searches all VaultEntries, which have the VaultEntryType = Heart_rate. After that there will searched for all VaultEntries which are in a range of 15 Minutes around an Heart_Rate event.
-
-
-
-
-**See also:** [ThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter), [OverThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses), [UnderThresholdFilter](https://github.com/tiweGH/OpenDiabetes/wiki/ThresholdFilter#subclasses)
-[[images/threshold_filter.jpg|alt=Filter]]
