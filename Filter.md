@@ -47,9 +47,13 @@ One possible example for this Filter woud be following:
 
 `
     	Filter firstFilter = new EventFilter(VaultEntryType.HEART_RATE);
+
     	Filter secondFilter = new TimePointFilter(LocalTime.MIN, 15);
+
     	List<VaultEntry> data = StaticDataset.getStaticDataset();
+
     	Filter combinationFilter = new CombinationFilter(data, firstFilter, secondFilter);
+
     	FilterResult result = combinationFilter.filter(data);
 `
 
