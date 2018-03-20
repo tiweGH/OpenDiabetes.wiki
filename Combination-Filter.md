@@ -1,8 +1,8 @@
 
 ## Contents
-1. [Combination Filter](#outline)
-1. [How to use](#method-summary)
-1. [Important Notes](#filter-types)
+1. [Combination Filter](#combination-filter)
+1. [How to use](#how-to-use)
+1. [Important Notes](#important-notes)
 
 
 ## Combination Filter
