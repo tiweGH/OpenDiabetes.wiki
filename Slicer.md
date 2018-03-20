@@ -16,11 +16,11 @@ Creates a list of SliceEntrys from a list of VaultEntry. This is particularly us
 
 ## Pre Processing
 Unlike filters the preprocessing methods found in the preprocessing module manipulates entries in a list or checks if a certain condition is true. 
-# Clusterprocessor
+### Clusterprocessor
 The clusterprocessor creates a new dataset which consists of clusters. Clusters are the sum of vault entries within a given time span. Clusters 
 
-# Gap remover
+### Gap remover
 Removes gaps in the dataset by filling in VaultEntryType EMPTY for every missing timestamp.
 
-# Query
+### Query
 Query is a control function that checks whether given filter works correctly. If erroneous behaviour is detected (like unusual high values) the whole dataset will be deleted. 
