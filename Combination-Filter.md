@@ -7,7 +7,14 @@
 
 ## Combination Filter
 The combination filter offers the ability to combine two different filters. Therefore a second filter uses the result of the previous filter (or result) and applies the method "update()" on the original and complete dataset.
-With this approach it is possible to combine two different types of filters and achieve a correct result. Example: A user wants to observe timespans around all GLUCOSE_CGM entries in a given dataset. The first filter would be a type-filter to extract the GLUCOSE_CGM entries. The second filter would be a timespan-filter that returns timespans around all found GLUCOSE_CGM entries. 
+With this approach it is possible to combine two different types of filters and achieve a correct result. <p>
+Example:<br>
+ A user wants to observe timespans around all `GLUCOSE_CGM `entries in a given dataset. The first filter would be a type-filter to extract the `GLUCOSE_CGM `entries. The second filter would be a timespan-filter that returns timespans around all found `GLUCOSE_CGM `entries.<br>
+In Code:<br>
+`Filter typeFilter = new VaultEntryTypeFilter(new VaultEntryTypeFilterOption(VaultEntryType.GLUCOSE_CGM));`<br>
+`Filter timePointFilter = new TimePointFilter(new TimePointFilterOption(X*, timeMarginInMinutes));`<br>
+`Filter combinationFilter = new CombinationFilter(new CombinationFilterOption(givenDataset, typeFilter, timePointFilter));`<p>
+_(*Note that "X" has to be a valid LocalTime, which won't be used and will be updated in the CombinationFilter for each GLUCOSE_CGM  entry)_
 
 
 ## How to use
