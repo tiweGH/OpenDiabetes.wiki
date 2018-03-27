@@ -30,6 +30,7 @@ Consider that the order of the applied Filters is relavant. Filters that are not
 
 ## Exemplary behavior of some combined Filters
 Assume that X is the result after the first filter.
+
 Filter 2 | Behavior
 ---------|---------
 AndFilter | see respective internal Filter
