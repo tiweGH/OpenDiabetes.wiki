@@ -23,7 +23,7 @@ Parameters are:
 - Dataset
 - Filter #1 (optional. If no filter is defined the previous result will automatically be used)
 - Filter #2
-Once the Option file is set the combination filter can be created by using the Option file
+Once the Option class is set, the combination filter can be created by using the Option class.
 
 ## Important Notes
 Consider that the order of the applied Filters is relavant. Filters that are not commutative.
