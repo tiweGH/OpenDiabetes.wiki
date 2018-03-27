@@ -27,3 +27,9 @@ Once the Option file is set the combination filter can be created by using the O
 
 ## Important Notes
 Consider that the order of the applied Filters is relavant. Filters that are not commutative.
+
+##
+
+Filter 2 | Behavior
+---------|---------
+"And" Filter | see respective internal Filter
