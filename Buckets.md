@@ -4,8 +4,8 @@
 1. [BucketEntry](#method-summary)
 1. [BucketEventTriggers](#BucketEventTriggers)
    1. [xxx](#xxx)
-1. [BucketProcessor](#filter-types)
-   1. [xxx](#xxx)
+1. [BucketProcessor](#bucketProcessor)
+   1. [Run Process](#xxx)
    1. [xxx](#xxx)
 
 ## Outline
@@ -16,4 +16,20 @@ BucketEntry is a data type that is needed for converting Vault Entry Types to a 
 The BucketEventTriggers class gathers many different lists containing VaultEntryTypes. The lists are represended as key, value pairs in hashmaps. All these lists are needed for different preprocessing steps and appear mostly within the BucketProcessor_runable class.
 
 ## BucketProcessor
-The BucketProcessor class ... is huge!
+#### Run Process
+To start processing call the function runProcess(). 
+- create a list of BucketEntrys out of the given list of VaultEntrys
+	- there is atleast one BucketEntry per timestamp starting with 
+	  the timestamp of the first VaultEntry and ending with the 
+	  timestamp of the last VaultEntry
+- set and update all the data inside the BucketEntrys
+- remove all unneeded bucketEntry
+	- after this the list of BucketEntrys will only have one 
+	  BucketEntry per timestamp containing all the needed data
+- compute all needed values and merge all values that need to be merged
+- set up data for interpolation
+- run the interpolation
+- create a list of FinalBucketEntrys according to the wanted BucketEntry
+  size 
+	- FinalBucketEntrys only contain data that relevant for the ML
+
