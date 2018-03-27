@@ -18,7 +18,7 @@ _(*Note that "X" has to be a valid LocalTime, which won't be used and will be up
 
 
 ## How to use
-To use the combination filter an Object file needs to be created first. 
+To use the combination filter an Option class needs to be created first. 
 Parameters are:
 - Dataset
 - Filter #1 (optional. If no filter is defined the previous result will automatically be used)
@@ -28,8 +28,16 @@ Once the Option file is set the combination filter can be created by using the O
 ## Important Notes
 Consider that the order of the applied Filters is relavant. Filters that are not commutative.
 
-##
-
+## Exemplary behavior of some combined Filters
+Assume that X is the result after the first filter.
 Filter 2 | Behavior
 ---------|---------
-"And" Filter | see respective internal Filter
+AndFilter | see respective internal Filter
+DateTimePointFilter | filters around timepoints of all entries in X
+NegateFilter | see respective internal Filter
+OrFilter | see respective internal Filter
+PositionFilter | see respective internal Filter
+QueryFilter | see respective internal Filter
+TimePointFilter | filters around relative timepoints of all entries in X
+TimeGroupFilter | filters by type-groups of all entries in X
+VaultEntryTypeFilter | filters by all types of all entries in x
