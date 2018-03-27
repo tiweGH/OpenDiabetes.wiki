@@ -3,7 +3,7 @@
 1. [Combination Filter](#combination-filter)
 1. [How to use](#how-to-use)
 1. [Important Notes](#important-notes)
-
+1. [Exemplary behavior](#exemplary-behavior-of-some-combined-filters)
 
 ## Combination Filter
 The combination filter offers the ability to combine two different filters. Therefore a second filter uses the result of the previous filter (or result) and applies the method "update()" on the original and complete dataset.
