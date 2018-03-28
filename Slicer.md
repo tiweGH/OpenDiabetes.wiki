@@ -20,11 +20,11 @@ Returns a list of VaultEntrys. This format is most common for further processing
 ## Pre Processing
 Unlike filters the preprocessing methods found in the preprocessing module manipulates entries in a list or checks if a certain condition is true. 
 
-### Clusterprocessor
+#### Clusterprocessor
 The Clusterprocessor creates a new dataset which consists of clusters. Clusters are the sum of vault entries within a given time span. Cluster size depends on a given variable. The according timestamp is calculated by the centroid of the clustered entries.
 
-### Gap remover
+#### Gap remover
 Removes gaps in the dataset by filling in VaultEntryType EMPTY for every missing timestamp.
 
-### Query
+#### Query
 Query is a control function that checks whether given filter works correctly. If erroneous behaviour is detected (like unusual high values) the whole dataset will be deleted. 
