@@ -3,15 +3,15 @@
 1. [Outline](#outline)
 1. [BucketEntry](#method-summary)
 1. [BucketEventTriggers](#BucketEventTriggers)
-1. [BucketProcessor](#bucketProcessor)
-   1. [Run Process](#xxx)
+1. [How To](#how-to)
+   1. [Run Process](#run-process)
 
 ## Outline
-BucketEntry is a data type that is needed for converting Vault Entry Types to a format suitable for machine learning purposes. It holds all relevant and implicit information that is inside a list of VaultEntrys. Since various Vault Entrys influence each other (for example in terms of act times) it is necessary to create a more comprehensive data type capable of modelling these characteristics as they are needed for the machine learning processes. 
+BucketEntry is a data type that is needed for converting VaultEntryTypes to a format suitable for machine learning purposes. It holds all relevant and implicit information that is inside a list of VaultEntrys. Since various Vault Entrys influence each other (for example in terms of act times) it is necessary to create a more comprehensive data type capable of modelling these characteristics as they are needed for the machine learning processes. Please see the image below to get a rough overview of the transformation process. 
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
 ## BucketEventTriggers
-The BucketEventTriggers class gathers many different lists containing VaultEntryTypes. The lists are represended as key, value pairs in hashmaps. All these lists are needed for different preprocessing steps and appear mostly within the BucketProcessor_runable class.
+The BucketEventTriggers class gathers many different lists containing VaultEntryTypes. The lists are represended as key, value pairs in hashmaps. All these lists are needed for different preprocessing steps.
 
 ## How To
 #### Run Process
