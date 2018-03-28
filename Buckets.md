@@ -12,7 +12,7 @@ BucketEntry is a data type that is needed for converting VaultEntryTypes to a fo
 The BucketEventTriggers class gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represended as key, value pairs organized in hashmaps.
 Whenever a new VaultEntryType is needed it has to be added to the correct HashSet or HashMap according to its desired handling. 
 
-New ML-relevant and onehot VaultEntryTypes are placed into one of these HashSets / HashMaps :
+New ML-relevant and onehot VaultEntryTypes are placed into one of these HashSets / HashMaps:
 - TRIGGER_EVENT_ACT_TIME_GIVEN
 - TRIGGER_EVENT_ACT_TIME_TILL_NEXT_EVENT
 - TRIGGER_EVENT_ACT_TIME_ONE
