@@ -5,8 +5,6 @@ Find all entries with an CGM Value greater than 180 with no Meal Event three hou
 
 `
 public class BolusGreater180NoMeal3h extends FilterFactory {
-//... einen Bolus bei einem CGM Wert > 180 enthalten und 3h davor oder danach keine Meal-Events sind.
-
     List<Filter> filters = new ArrayList<>();
 
     public BolusGreater180NoMeal3h(List<VaultEntry> data, VaultEntryTypeGroup group, int absenceMargin, double value) {
