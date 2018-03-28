@@ -1,3 +1,5 @@
+This article explains the BucketProcessor, its preprocessing methods and the BucketEntry datatype.
+
 ## Contents
 1. [Outline](#outline)
 1. [BucketEntry](#method-summary)
