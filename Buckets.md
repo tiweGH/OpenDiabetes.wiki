@@ -3,6 +3,7 @@ This article explains the BucketProcessor, its preprocessing methods and the Buc
 ## Contents
 1. [Outline](#outline)
 1. [BucketEntry](#bucketentry)
+1. [FinalBucketEntry](#finalbucketentry)
 1. [BucketEventTriggers](#BucketEventTriggers)
 1. [How To Run](#how-to-run)
 
@@ -11,6 +12,9 @@ BucketEntry is a data type that is needed for converting VaultEntryTypes to a fo
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
 ## BucketEntry
+
+## FinalBucketEntry
+
 ## BucketEventTriggers
 The BucketEventTriggers class (to be found in the vault.container package) gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represented as key, value pairs organized in hashmaps.
 Whenever a new VaultEntryType is needed it has to be added manually to the correct HashSet or HashMap according to its desired handling. 
