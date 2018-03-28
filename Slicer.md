@@ -1,7 +1,7 @@
 The Slicer combines several filters that are applied successively on the input list. 
 
 ## Contents
-1. [Slicer](#slicer)
+1. [Outline](#outline)
 1. [Data Slicer](#data-slicer)
 1. [VaultEntry Slicer](#vaultentry-slicer)
 1. [Pre Processing](#pre-processing)
