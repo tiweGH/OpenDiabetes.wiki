@@ -12,8 +12,13 @@ BucketEntry is a data type that is needed for converting VaultEntryTypes to a fo
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
 ## BucketEntry
+BucketEntrys hold the information from the attached VaultEntry and all the relevant information for the timestamp for which the BucketEntry stands. The information stored inside the BucketEntry is used to calculate and set all needed Values for the machine lerner.
+
+During the creation of the list of BucketEntrys at least one BucketEntry will be created for each timestamp starting with the timestamp from the first given VaultEntry and ending with the timestamp of the last given VaultEntry.
 
 ## FinalBucketEntry
+FinalBucketEntrys are created out of the BucketEntrys at the end of the VaultEntry data processing and only contain information that is necessary for the machine learner.
+FinalBucketEntrys are also the entries that are handed to the ML-exporter.
 
 ## BucketEventTriggers
 The BucketEventTriggers class (to be found in the vault.container package) gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represented as key, value pairs organized in hashmaps.
