@@ -31,4 +31,4 @@ To start processing call the function runProcess().
   size 
 	- FinalBucketEntrys only contain data that relevant for the ML
 
-![](https://www.blah.de/bilder/blah-postkarte-vorderseite.jpg =200x100)
+![](https://www.blah.de/bilder/blah-postkarte-vorderseite.jpg | width=200)
