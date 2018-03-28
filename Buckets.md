@@ -9,8 +9,8 @@ BucketEntry is a data type that is needed for converting VaultEntryTypes to a fo
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
 ## BucketEventTriggers
-The BucketEventTriggers class gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represended as key, value pairs organized in hashmaps.
-Whenever a new VaultEntryType is needed it has to be added to the correct HashSet or HashMap according to its desired handling. 
+The BucketEventTriggers class (to be found in the vault.container package) gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represented as key, value pairs organized in hashmaps.
+Whenever a new VaultEntryType is needed it has to be added manually to the correct HashSet or HashMap according to its desired handling. 
 
 New ML-relevant and onehot VaultEntryTypes are placed into one of these HashSets / HashMaps:
 - TRIGGER_EVENT_ACT_TIME_GIVEN
