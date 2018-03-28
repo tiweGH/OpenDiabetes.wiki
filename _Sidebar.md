@@ -7,6 +7,6 @@
   * [BucketEntry](https://github.com/tiweGH/OpenDiabetes/wiki/Buckets#bucketentry)
   * [FinalBucketEntry](https://github.com/tiweGH/OpenDiabetes/wiki/Buckets#finalbucketentry)
   * [BucketEventTriggers](https://github.com/tiweGH/OpenDiabetes/wiki/Buckets#BucketEventTriggers)
-  * [How To Run](https://github.com/tiweGH/OpenDiabetes/wiki/Buckets#howtorun)
+  * [How To Run](https://github.com/tiweGH/OpenDiabetes/wiki/Buckets#how-to-run)
 * [ML Exporter](https://github.com/tiweGH/OpenDiabetes/wiki/ML-Exporter)
 * [Slicer](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer)
