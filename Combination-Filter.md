@@ -29,7 +29,7 @@ Once the Option class is set, the combination filter can be created by using the
 Consider that the order of the applied Filters is relavant. Filters that are not commutative.
 
 ## Exemplary behavior of some combined Filters
-Assume that X is the result after the first filter.
+Assume that 'X' is the result list after the first filter.
 
 Filter 2 | Behavior
 ---------|---------
