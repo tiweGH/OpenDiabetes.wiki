@@ -14,5 +14,5 @@
 * [Slicer](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer)
   * [Outline](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer#outline)
   * [Data Slicer](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer#data-slicer)
-  * [VaultEntry Slicer] (https://github.com/tiweGH/OpenDiabetes/wiki/Slicer#vaultentry-slicer)
+  * [VaultEntry Slicer](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer#vaultentry-slicer)
   * [Pre Processing](https://github.com/tiweGH/OpenDiabetes/wiki/Slicer#pre-processing)
