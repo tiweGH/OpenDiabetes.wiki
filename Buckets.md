@@ -15,7 +15,8 @@ The BucketEventTriggers class gathers many different lists containing VaultEntry
 
 ## How To
 #### Run Process
-To start processing call the function runProcess(). 
+To start processing call the function runProcess() from the BucketProcessor class.
+The following will give a summary of the executed steps: 
 - create a list of BucketEntrys out of the given list of VaultEntrys
 	- there is atleast one BucketEntry per timestamp starting with 
 	  the timestamp of the first VaultEntry and ending with the 
