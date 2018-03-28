@@ -1,4 +1,4 @@
-
+The Combination Filter combines two different filters for great flexibility and complex processing. 
 ## Contents
 1. [Combination Filter](#combination-filter)
 1. [How to use](#how-to-use)
