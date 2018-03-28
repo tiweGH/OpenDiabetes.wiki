@@ -11,7 +11,29 @@ BucketEntry is a data type that is needed for converting VaultEntryTypes to a fo
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
 ## BucketEventTriggers
-The BucketEventTriggers class gathers many different lists containing VaultEntryTypes. The lists are represended as key, value pairs in hashmaps. All these lists are needed for different preprocessing steps.
+The BucketEventTriggers class gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represended as key, value pairs organized in hashmaps.
+Whenever a new VaultEntryType is needed it has to be added to the correct HashSet or HashMap according to its desired handling. 
+
+New ML-relevant and onehot VaultEntryTypes are placed into one of these HashSets / HashMaps :
+- TRIGGER_EVENT_ACT_TIME_GIVEN
+- TRIGGER_EVENT_ACT_TIME_TILL_NEXT_EVENT
+- TRIGGER_EVENT_ACT_TIME_ONE
+- TRIGGER_EVENTS_NOT_YET_SET
+
+New ML-relevant but not onehot VaultEntryTypes are placed into on of these HashSets / HashMaps :
+- TRIGGER_EVENT_NOT_ONE_HOT_ACT_TIME_SET
+- TRIGGER_EVENT_NOT_ONE_HOT_ACT_TIME_GIVEN
+- TRIGGER_EVENT_NOT_ONE_HOT_ACT_TIME_TILL_NEXT_EVENT
+- TRIGGER_EVENT_NOT_ONE_HOT_ACT_TIME_ONE
+- TRIGGER_EVENT_NOT_ONE_HOT_VALUE_IS_A_TIMESTAMP
+
+If there are VaultEntryTypes that are to be summed up they have to be added into the HashSet via a new created HashSet that contains all the VaultEntryTypes that should be added together :
+- HASHSETS_TO_SUM_UP
+
+All VaultEntryTypes in this HashSet will be interpolated :
+- HASHSET_FOR_LINEAR_INTERPOLATION
+
+
 
 ## How To
 #### Run Process
