@@ -1,10 +1,8 @@
-
 ## Contents
 1. [Outline](#outline)
 1. [BucketEntry](#method-summary)
 1. [BucketEventTriggers](#BucketEventTriggers)
-1. [How To](#how-to)
-   1. [Run Process](#run-process)
+1. [How To Run](#how-to-run)
 
 ## Outline
 BucketEntry is a data type that is needed for converting VaultEntryTypes to a format suitable for machine learning purposes. It holds all relevant and implicit information that is inside a list of VaultEntrys. Since various Vault Entrys influence each other (for example in terms of act times) it is necessary to create a more comprehensive data type capable of modelling these characteristics as they are needed for the machine learning processes. Please see the image below to get a rough overview of the transformation process. For a more detailed description of this process go to the "How To" part in this article. 
@@ -35,9 +33,8 @@ All VaultEntryTypes in this HashSet will be interpolated :
 
 
 
-## How To
-#### Run Process
-To start processing call the function runProcess() from the BucketProcessor class.
+## How To Run
+To start processing call the function **runProcess() **from the BucketProcessor class.
 The following will give a summary of the executed steps: 
 - create a list of BucketEntrys out of the given list of VaultEntrys
 	- there is atleast one BucketEntry per timestamp starting with 
