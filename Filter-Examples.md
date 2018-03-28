@@ -3,7 +3,7 @@
 # Example 1
 Find all entries with an CGM Value greater than 180 with no Meal Event three hours before or after. 
 
-`
+`  
 public class BolusGreater180NoMeal3h extends FilterFactory {
     List<Filter> filters = new ArrayList<>();
 
