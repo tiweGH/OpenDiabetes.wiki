@@ -2,7 +2,7 @@ This article explains the BucketProcessor, its preprocessing methods and the Buc
 
 ## Contents
 1. [Outline](#outline)
-1. [BucketEntry](#method-summary)
+1. [BucketEntry](#bucketentry)
 1. [BucketEventTriggers](#BucketEventTriggers)
 1. [How To Run](#how-to-run)
 
@@ -10,6 +10,7 @@ This article explains the BucketProcessor, its preprocessing methods and the Buc
 BucketEntry is a data type that is needed for converting VaultEntryTypes to a format suitable for machine learning purposes. It holds all relevant and implicit information that is inside a list of VaultEntrys. Since various Vault Entrys influence each other (for example in terms of act times) it is necessary to create a more comprehensive data type capable of modelling these characteristics as they are needed for the machine learning processes. Please see the image below to get a rough overview of the transformation process. For a more detailed description of this process go to the "How To" part in this article. 
 ![](https://github.com/tiweGH/OpenDiabetes/blob/master/docs/BucketProcessor_small_color.png)
 
+## BucketEntry
 ## BucketEventTriggers
 The BucketEventTriggers class (to be found in the vault.container package) gathers many different lists containing VaultEntryTypes to group them for certain preprocessing steps. The lists are represented as key, value pairs organized in hashmaps.
 Whenever a new VaultEntryType is needed it has to be added manually to the correct HashSet or HashMap according to its desired handling. 
