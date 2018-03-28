@@ -1,3 +1,7 @@
+The Machine Learning Exporter creates a CSV File from a list of BucketEntries.
+## Contents
+1. [ML Exporter](#ml-exporter)
+1. [Export format](#export-format)
 ## ML Exporter
 The main purpose of the ML Exporter is to export a csv file containing training data for Machine Learning approches. The results of this Exporter won't be dispylayed in the GUI.  
 As an input the Exporter accepts a list of bucket entries which is already preprocessed (by the BucketProcessor) so it contains all relevant information from the raw data (i.e. VaultEntries). It gathers the header informations from the ARRAY_ENTRIES_AFTER_MERGE_TO-HashMap within the BucketEventTriggers class, adds an index number and writes the informations from the input list line by line into the csv file.  
