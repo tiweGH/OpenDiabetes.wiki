@@ -6,7 +6,7 @@ The Slicer combines several filters that are applied successively on the input l
 1. [VaultEntry Slicer](#vaultentry-slicer)
 1. [Pre Processing](#pre-processing)
 
-## Slicer
+## Outline
 The Slicer combines several Filters and applies them successively on a given input list. As a consequence the input list gets smaller (or stays the same) with each applied filter. With the register() method it is possible to add a filter to the slicer. 
 
 There are two different types of slicers.
