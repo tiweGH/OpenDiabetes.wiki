@@ -34,7 +34,7 @@ All VaultEntryTypes in this HashSet will be interpolated :
 
 
 ## How To Run
-To start processing call the function **runProcess() **from the BucketProcessor class.
+To start processing call the function **runProcess()** from the BucketProcessor class.
 The following will give a summary of the executed steps: 
 - create a list of BucketEntrys out of the given list of VaultEntrys
 	- there is atleast one BucketEntry per timestamp starting with 
