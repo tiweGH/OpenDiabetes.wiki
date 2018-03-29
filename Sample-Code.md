@@ -25,6 +25,7 @@ Find all entries with an CGM Value greater than 180 with no Meal Event three hou
 # Example 2 
 Find all entries with a Bolus value smaller than 60.
 
+    List<Filter> filters = new ArrayList<>();
 
     public BolusCGMLess60(List<VaultEntry> data, VaultEntryTypeGroup group, double value) {
         filters.add(
@@ -39,7 +40,10 @@ Find all entries with a Bolus value smaller than 60.
     }
 
 # Example 3
-Find all auto-suspends at night with no bolus events 4h before. 
+Find all auto-suspends at night with no bolus events 4h before.  
+
+    List<Filter> filters = new ArrayList<>();
+
 
     public NigthAutoSuspendBolus4h(List<VaultEntry> data, VaultEntryType searchedType, VaultEntryTypeGroup groupInMargin, int timeMarginMinutes, LocalTime startTime, LocalTime endTime) {
         filters.add(new TimeSpanFilter(new TimeSpanFilterOption(startTime, endTime)));
@@ -56,7 +60,7 @@ Find all auto-suspends at night with no bolus events 4h before.
 # Example 4
 Find all entries with cgm value under 70 with a steep elevation to 90 or more within 4 hours.
 
-public class GlucoseElevation extends FilterFactory {
+
 
     List<Filter> filters = new ArrayList<>();
 
@@ -84,9 +88,3 @@ public class GlucoseElevation extends FilterFactory {
 
     }
 
-    @Override
-    protected List<Filter> factoryMethod() {
-
-        return filters;
-    }
-}
