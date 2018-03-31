@@ -7,7 +7,7 @@
    1. [Threshold-Related Filter](#threshold-related-filter)
 
 ## Outline
-For data filtering we provide the abstract ``Filter`` class. Filters can be registered at processing services like the ``DataSlicer`` and have to extend the Filter class. Multiple filters are combined with the logical "and" paradigm. As shown in the figure below, filters take a data array together with options. The filter will delete not matching data from the array and returns it together with a list of time spans where continuous data is present (this could be used to find the data in the complete array again). 
+For data filtering we provide the abstract ``Filter`` class. Filters can be registered at processing services like the ``DataSlicer`` and have to extend the Filter class. Multiple filters are combined with the logical "and" paradigm. As shown in the figure below, filters take a data array together with options. The filter will delete not matching data from the array and returns the wanted data together with a list of time spans where continuous data is present (this could be used to find the data in the complete array again). 
 [[images/filter_block.jpg|alt=Filter]]
 
 
@@ -18,7 +18,7 @@ For basic method summary, [see also the Filter Javadoc](https://tiwegh.github.io
 ## Filter Types
 
 ### Time-Related Filter
-This kind of filters are used to find a time point or a time span where some kind of event happened or some kind of data is available or not available. For instance, if you want to check the basal insulin rate you search for time spans where no bolus is given. Filters of the time point type should provide a margin option enable data observation around the found point.  
+This kind of filter is used to find a time point or a time span where some kind of event happened or some kind of data is available or not available. For instance, if you want to check the basal insulin rate you search for time spans where no bolus is given. Filters of the time point type should provide a margin option enable data observation around the found point.  
 
 **See also:** [DateTimePointFilter](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/DateTimePointFilter.html), [DateTimeSpanFilter](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/DateTimeSpanFilter.html), [TimePointFilter](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/TimePointFilter.html), [TimeSpanFilter](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/TimeSpanFilter.html)
 [[images/time_filter.jpg|alt=Filter]]  
