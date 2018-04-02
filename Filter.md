@@ -11,7 +11,8 @@ For data filtering we provide the abstract ``Filter`` class. Filters can be regi
 [[images/filter_block.jpg|alt=Filter]]
 
 
-For basic method summary, [see also the Filter Javadoc](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/Filter.html)
+For basic method summary, [see also the Filter Javadoc](https://tiwegh.github.io/OpenDiabetes/de/jhit/opendiabetes/vault/processing/filter/Filter.html)<br>
+Also note, thall all relevant parameters for initialization have to be given via a FilterOption Object,<br> see [FilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/FilterOption.html) and its subclasses
 
 
 
