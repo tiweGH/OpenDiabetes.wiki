@@ -10,10 +10,17 @@ The combination filter offers the ability to combine two different filters. Ther
 With this approach it is possible to combine two different types of filters and achieve a correct result. <p>
 Example:<br>
  A user wants to observe timespans around all `GLUCOSE_CGM `entries in a given dataset. The first filter would be a type-filter to extract the `GLUCOSE_CGM `entries. The second filter would be a timespan-filter that returns timespans around all found `GLUCOSE_CGM `entries.<br>
-In Code:<br>
-`Filter typeFilter = new VaultEntryTypeFilter(new VaultEntryTypeFilterOption(VaultEntryType.GLUCOSE_CGM));`<br>
-`Filter timePointFilter = new TimePointFilter(new TimePointFilterOption(X*, timeMarginInMinutes));`<br>
-`Filter combinationFilter = new CombinationFilter(new CombinationFilterOption(givenDataset, typeFilter, timePointFilter));`<p>
+In Code:
+
+        new CombinationFilter(
+	        new CombinationFilterOption(
+		        givenDataset,             //can be a DatasetMarker
+		        new VaultEntryTypeFilter(
+			        new VaultEntryTypeFilterOption(VaultEntryType.GLUCOSE_CGM)), 
+		        new TimePointFilter(
+			        new TimePointFilterOption(X*, timeMarginInMinutes))));
+
+
 _(*Note that "X" has to be a valid LocalTime, which won't be used and will be updated in the CombinationFilter for each GLUCOSE_CGM  entry)_
 
 
@@ -24,6 +31,8 @@ Parameters are:
 - Filter #1 (optional. If no filter is defined the previous result will automatically be used)
 - Filter #2
 Once the Option class is set, the combination filter can be created by using the Option class.
+
+For further information see: [CombinationFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/CombinationFilter.html), [CombinationFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/CombinationFilterOption.html),
 
 ## Important Notes
 Consider that the order of the applied Filters is relavant. Filters that are not commutative.
