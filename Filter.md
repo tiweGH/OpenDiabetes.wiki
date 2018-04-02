@@ -39,11 +39,11 @@ Combine Filter behaviour of multiple filters, or query results.<br>
 If you want to create combined Filters, see [Combination Filter](https://github.com/tiweGH/OpenDiabetes/wiki/Combination-Filter)<p>
 These Filters are usually non-commutative, meaning the order of executuion matters for the final result!<p>
 Filters with advanced behaviour are:<br>
-* [CombinationFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/CombinationFilter.html)
-* [CounterFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/CounterFilter.html)
-* [LogicFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/LogicFilter.html)
-* [PositionFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/PositionFilter.html)
-* [QueryFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/QueryFilter.html)
-* [TimeClusterFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/TimeClusterFilter.html)
+* [CombinationFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/CombinationFilter.html) and [CombinationFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/CombinationFilterOption.html)
+* [CounterFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/CounterFilter.html) and [CounterFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/CounterFilterOption.html)
+* [LogicFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/LogicFilter.html) and [LogicFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/LogicFilterOption.html)
+* [PositionFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/PositionFilter.html) and [PositionFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/PositionFilterOption.html)
+* [QueryFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/QueryFilter.html) and [QueryFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/QueryFilterOption.html)
+* [TimeClusterFilter](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/TimeClusterFilter.html) and [TimeClusterFilterOption](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/options/TimeClusterFilterOption.html)
 
 
