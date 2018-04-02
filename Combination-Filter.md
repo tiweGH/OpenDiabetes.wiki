@@ -27,7 +27,7 @@ _(*Note that "X" has to be a valid LocalTime, which won't be used and will be up
 ## How to use
 To use the combination filter an Option class needs to be created first. 
 Parameters are:
-- Dataset
+- Dataset or a [DatasetMarker](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/DatasetMarker.html) Object
 - Filter #1 (optional. If no filter is defined the previous result will automatically be used)
 - Filter #2
 Once the Option class is set, the combination filter can be created by using the Option class.
