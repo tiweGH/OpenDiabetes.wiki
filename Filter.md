@@ -34,7 +34,7 @@ This kind of filter are used to find data over or under a certain threshold.
 ### Boolean Filter
 These Filter provide logical ["And"/conjunction](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/AndFilter.html), ["Or"/disjunction](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/OrFilter.html) and ["Negation"](https://tiwegh.github.io/OpenDiabetes/de/opendiabetes/vault/processing/filter/NegateFilter.html) behavior for one or mulitple Filters.
 
-### Advanced Filters
+### Advanced Filter
 Combine Filter behaviour of multiple filters, or query results.<br>
 If you want to create combined Filters, see [Combination Filter](https://github.com/tiweGH/OpenDiabetes/wiki/Combination-Filter)<p>
 These Filters are usually non-commutative, meaning the order of executuion matters for the final result!<p>
